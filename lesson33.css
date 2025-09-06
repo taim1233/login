@@ -1,0 +1,52 @@
+ div{
+ background-color: blue;
+    width: 200px;
+    height: 200px;
+    animation-name:x ;
+    animation-duration:1s ;
+     translate: 200px 300px;
+    /* animation-delay:4s; */
+    animation-iteration-count: 10;
+    border-radius:200px 
+
+}
+  @keyframes x{
+
+    from{
+        transform: rotate(0deg) scale(1);
+    }
+    to{
+        transform: rotate(360deg) scale(3);
+    } }
+ 
+
+@keyframes x{
+    0% {
+        translate: 0 0;
+        background-color:red; 
+        rotate:100deg
+    }
+    25% {
+        translate: 500px 0;
+       background-color: green;
+       rotate:200deg
+
+    }
+    50% {
+        translate: 500px 500px;
+        background-color:brown;
+        rotate:300deg
+
+    }
+    75% {
+        translate: 0 500px;
+        background-color:orange;
+        rotate:400deg
+    }
+    100% {
+        translate: 0 0;
+        background-color:pink ;
+        rotate:500deg
+
+    }
+} 
